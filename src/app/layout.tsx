@@ -42,6 +42,7 @@ export const metadata: Metadata = {
     languages: { en: "/", "zh-CN": "/", "x-default": "/" },
   },
   openGraph: {
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "DEEP · The Seven Layers of Human Capability Evolution" }],
     title: TITLE_EN,
     description:
       "Seven recursive layers of human capability — the evolutionary stack of intelligence, the operating system of civilization.",
@@ -52,6 +53,7 @@ export const metadata: Metadata = {
     alternateLocale: ["zh_CN"],
   },
   twitter: {
+    images: ["/twitter-image.png"],
     card: "summary_large_image",
     title: TITLE_EN,
     description:
